@@ -3414,3 +3414,1340 @@ footer,
         font-size: 25px;
     }
 }
+/* =========================================================
+   FINAL MOBILE FIX - ABOUT PAGE
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    /* ABOUT INTRODUCTION */
+
+    .about-introduction {
+        width: 100%;
+        max-width: 100%;
+        padding: 60px 25px;
+    }
+
+    .about-introduction-content {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .about-introduction-content h2 {
+        font-size: 34px;
+        line-height: 1.15;
+        max-width: 100%;
+    }
+
+    .about-introduction-content p:not(.section-label) {
+        max-width: 100%;
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+
+    /* WHAT WE DO */
+
+    .about-services {
+        width: 100%;
+        max-width: 100%;
+        padding: 60px 25px;
+    }
+
+    .about-services-heading {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 0 35px;
+    }
+
+    .about-services-heading h2 {
+        font-size: 34px;
+        line-height: 1.15;
+        max-width: 100%;
+    }
+
+    .about-service-grid {
+        width: 100%;
+        max-width: 100%;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .about-service-card {
+        width: 100%;
+        min-width: 0;
+        padding: 30px;
+    }
+
+    .about-service-card h3 {
+        font-size: 22px;
+    }
+
+    .about-service-card p {
+        max-width: 100%;
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+
+    /* OUR APPROACH */
+
+    .about-values {
+        width: 100%;
+        max-width: 100%;
+        padding: 60px 25px;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .about-values-content {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .about-values-content h2 {
+        font-size: 34px;
+        line-height: 1.15;
+        max-width: 100%;
+    }
+
+    .about-values-content p:not(.section-label) {
+        max-width: 100%;
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .about-values-list {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .about-values-list > div {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        padding: 20px 0;
+    }
+
+    .about-values-list strong,
+    .about-values-list span {
+        max-width: 100%;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .about-introduction-content h2,
+    .about-services-heading h2,
+    .about-values-content h2 {
+        font-size: 31px;
+    }
+
+    .about-service-card {
+        padding: 25px;
+    }
+
+    .about-values {
+        padding: 55px 25px;
+    }
+
+}
+/* =========================================================
+   INDUSTRIES PAGE - FINAL MOBILE OVERRIDE
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    /* -------------------------
+       INDUSTRIES HERO
+    ------------------------- */
+
+    .industries-hero {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 70px 25px !important;
+    }
+
+    .industries-hero h1 {
+        font-size: 38px !important;
+        line-height: 1.1 !important;
+        max-width: 100% !important;
+    }
+
+    .industries-hero p {
+        max-width: 100% !important;
+    }
+
+
+    /* -------------------------
+       INDUSTRIES INTRO
+    ------------------------- */
+
+    .industries-intro {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 60px 25px !important;
+    }
+
+    .industries-intro h2 {
+        font-size: 34px !important;
+        line-height: 1.15 !important;
+        max-width: 100% !important;
+    }
+
+    .industries-intro p {
+        max-width: 100% !important;
+    }
+
+
+    /* -------------------------
+       INDUSTRY CARDS
+    ------------------------- */
+
+    .industries-grid-section {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 60px 25px !important;
+    }
+
+    .industries-grid {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+
+        gap: 20px !important;
+    }
+
+    .industry-card {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+
+        padding: 30px !important;
+    }
+
+    .industry-card h3 {
+        font-size: 22px !important;
+        line-height: 1.3 !important;
+    }
+
+    .industry-card p {
+        width: 100% !important;
+        max-width: 100% !important;
+        font-size: 15px !important;
+        line-height: 1.7 !important;
+    }
+
+
+    /* -------------------------
+       APPLICATION FOCUS
+       ------------------------- */
+
+    .industry-focus {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        padding: 60px 25px !important;
+
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+
+        gap: 35px !important;
+    }
+
+    .industry-focus-content {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    .industry-focus h2 {
+        font-size: 34px !important;
+        line-height: 1.15 !important;
+        max-width: 100% !important;
+    }
+
+    .industry-focus p {
+        width: 100% !important;
+        max-width: 100% !important;
+        font-size: 16px !important;
+        line-height: 1.8 !important;
+    }
+
+    .industry-focus-visual {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+
+        min-height: 240px !important;
+
+        position: relative !important;
+        overflow: hidden !important;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .industries-hero h1 {
+        font-size: 34px !important;
+    }
+
+    .industries-intro h2,
+    .industry-focus h2 {
+        font-size: 31px !important;
+    }
+
+    .industry-card {
+        padding: 25px !important;
+    }
+
+    .industry-focus {
+        padding: 55px 25px !important;
+    }
+
+}
+/* =========================================================
+   QUALITY PAGE - MOBILE LAYOUT FIX
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+
+    /* =========================
+       QUALITY PRINCIPLES
+    ========================= */
+
+    .quality-grid {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        width: 100% !important;
+        gap: 18px !important;
+    }
+
+    .quality-card {
+        width: 100% !important;
+        min-width: 0 !important;
+        padding: 28px 24px !important;
+    }
+
+
+    /* =========================
+       QUALITY PROCESS
+    ========================= */
+
+    .quality-process {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 55px 25px !important;
+        overflow: hidden !important;
+    }
+
+    .quality-process > div:first-child {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin-bottom: 35px !important;
+    }
+
+    .quality-process-grid {
+        display: flex !important;
+        flex-direction: column !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        gap: 18px !important;
+        margin: 0 !important;
+    }
+
+    .quality-process-card {
+        display: block !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+        padding: 28px 24px !important;
+        border: 1px solid #e5e5e5 !important;
+        background: #fff !important;
+    }
+
+    .quality-process-card span {
+        display: block;
+        margin-bottom: 12px;
+        color: #b00000;
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+    .quality-process-card h3 {
+        margin: 0 0 12px;
+        font-size: 20px;
+    }
+
+    .quality-process-card p {
+        margin: 0;
+        color: #666;
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+}
+/* =========================================================
+   MOBILE OVERFLOW FIX
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    /* Prevent horizontal page overflow */
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* Keep all sections inside viewport */
+    section,
+    nav,
+    footer {
+        max-width: 100%;
+        overflow: hidden;
+    }
+
+    /* Fix all common grids */
+    .about-service-grid,
+    .industries-grid,
+    .quality-grid,
+    .products-preview-grid,
+    .home-industries-grid,
+    .product-list-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* Fix individual cards */
+    .about-service-card,
+    .industry-card,
+    .quality-card,
+    .product-preview-card,
+    .home-industry-card,
+    .product-list-item {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    /* Fix headings from becoming wider than viewport */
+    h1,
+    h2,
+    h3,
+    h4,
+    p {
+        max-width: 100%;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+    }
+
+    /* About page */
+    .about-introduction,
+    .about-values,
+    .industries-intro,
+    .industry-focus,
+    .quality-intro,
+    .quality-process {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* Fix quality/process layout */
+    .quality-process {
+        display: block;
+    }
+
+    /* Quote page */
+    .quote-section,
+    .quote-container,
+    .quote-form {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .quote-form {
+        display: grid;
+    }
+
+    .quote-form input,
+    .quote-form select,
+    .quote-form textarea {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    /* Contact layout */
+    .contact-container {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* Product pages */
+    .product-content,
+    .product-details,
+    .product-sidebar {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    /* Prevent oversized text from pushing layout */
+    .hero h1,
+    .product-hero h1,
+    .about-hero h1,
+    .industries-hero h1,
+    .quality-hero h1,
+    .contact-hero h1,
+    .quote-hero h1 {
+        max-width: 100%;
+        overflow-wrap: break-word;
+    }
+
+    /* Footer */
+    .footer-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+}
+
+
+/* =========================================================
+   EXTRA SMALL SCREEN FIX
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .about-service-grid,
+    .industries-grid,
+    .quality-grid,
+    .products-preview-grid,
+    .home-industries-grid,
+    .product-list-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-service-card,
+    .industry-card,
+    .quality-card {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .quote-form {
+        width: 100%;
+    }
+
+    .quote-form input,
+    .quote-form select,
+    .quote-form textarea {
+        width: 100%;
+    }
+
+}
+/* =========================================================
+   MOBILE ALIGNMENT FIX
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    /* Keep the page aligned to the viewport */
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* Consistent mobile horizontal spacing */
+    .quote-hero,
+    .quote-section,
+    .contact-section,
+    .about-introduction,
+    .about-services,
+    .about-values,
+    .industries-intro,
+    .industries-grid-section,
+    .industry-focus,
+    .quality-intro,
+    .quality-principles,
+    .quality-process {
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+
+    /* Quote hero content */
+    .quote-hero > div {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+    }
+
+    .quote-hero h1 {
+        font-size: 36px;
+        line-height: 1.12;
+        max-width: 100%;
+        margin-bottom: 18px;
+        letter-spacing: -0.5px;
+    }
+
+    .quote-hero p {
+        max-width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    /* Quote form alignment */
+    .quote-container {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+    }
+
+    /* Keep all cards aligned to same width */
+    .about-service-grid,
+    .industries-grid,
+    .quality-grid {
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .about-service-card,
+    .industry-card,
+    .quality-card {
+        width: 100%;
+        margin: 0;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL PHONE ALIGNMENT
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .quote-hero {
+        padding: 65px 25px;
+    }
+
+    .quote-hero h1 {
+        font-size: 34px;
+        line-height: 1.12;
+    }
+
+    .quote-hero p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+}
+/* =========================================================
+   QUOTE FORM ALIGNMENT FIX
+   ========================================================= */
+
+.quote-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    width: 100%;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+}
+
+.form-group label {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #222;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    max-width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #d8d8d8;
+    background: #fff;
+    font-family: inherit;
+    font-size: 15px;
+    color: #222;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #b00000;
+}
+
+.form-group textarea {
+    min-height: 160px;
+    resize: vertical;
+}
+
+.quote-form button {
+    width: fit-content;
+    padding: 15px 32px;
+    border: none;
+    background: #b00000;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 15px;
+}
+
+.quote-form button:hover {
+    background: #8d0000;
+}
+
+
+/* =========================================================
+   MOBILE QUOTE FORM
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    .quote-form {
+        gap: 18px;
+    }
+
+    .form-group {
+        width: 100%;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .quote-form button {
+        width: 100%;
+        text-align: center;
+    }
+
+}
+/* =========================================================
+   FINAL MOBILE FIXES
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    /* Product cards must stack on mobile */
+    .product-list-grid {
+        grid-template-columns: 1fr !important;
+        width: 100%;
+    }
+
+    /* Homepage product cards */
+    .products-preview-grid {
+        grid-template-columns: 1fr !important;
+        width: 100%;
+    }
+
+    /* Homepage industry cards */
+    .home-industries-grid {
+        grid-template-columns: 1fr !important;
+        width: 100%;
+    }
+
+    /* Prevent cards from overflowing */
+    .product-list-item,
+    .product-preview-card,
+    .home-industry-card {
+        width: 100%;
+        min-width: 0;
+    }
+}
+@media (max-width: 768px) {
+
+    .product-list-grid {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        width: 100% !important;
+    }
+
+    .product-list-item {
+        width: 100% !important;
+        min-width: 0 !important;
+    }
+
+}
+/* =========================
+   MOBILE HOME PRODUCT GRID
+========================= */
+
+@media (max-width: 768px) {
+
+    .home-product-grid {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        gap: 25px;
+    }
+
+    .home-product-card {
+        width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    .home-product-visual {
+        width: 100%;
+        height: 200px;
+    }
+
+    .home-product-content {
+        padding: 25px;
+    }
+
+}
+/* =========================
+   MOBILE NAVIGATION FIX
+========================= */
+
+@media (max-width: 768px) {
+
+    nav {
+        padding: 18px 20px !important;
+        gap: 16px !important;
+        text-align: center;
+    }
+
+    nav > a {
+        font-size: 21px !important;
+        white-space: nowrap;
+    }
+
+    nav div {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 14px !important;
+    }
+
+    nav div a {
+        font-size: 13px !important;
+        white-space: nowrap;
+    }
+
+}
+/* =========================
+   REMOVE TOP WHITE GAP
+========================= */
+
+html,
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+nav {
+    margin-top: 0 !important;
+}
+/* =========================
+   MOBILE PRODUCT HERO
+========================= */
+
+@media (max-width: 768px) {
+
+    .product-hero {
+        padding: 60px 25px !important;
+        min-height: auto !important;
+    }
+
+    .product-hero > div {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .product-hero h1 {
+        font-size: 38px !important;
+        line-height: 1.1 !important;
+        margin-bottom: 18px;
+    }
+
+    .product-hero p {
+        font-size: 15px;
+        line-height: 1.6;
+        max-width: 100%;
+    }
+
+}
+/* =========================
+   MOBILE PRODUCT CONTENT
+========================= */
+
+@media (max-width: 768px) {
+
+    .product-content {
+        padding: 50px 20px !important;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .product-details {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding-left: 0 !important;
+        min-width: 0 !important;
+    }
+
+    .product-list-heading {
+        margin-bottom: 30px;
+    }
+
+    .product-list-heading h2 {
+        font-size: 28px !important;
+        line-height: 1.2;
+    }
+
+    .product-list-heading p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+}
+/* =========================
+   MOBILE PRODUCT CARDS
+========================= */
+
+@media (max-width: 768px) {
+
+    .product-list-item {
+        padding: 25px !important;
+        min-height: 200px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box;
+    }
+
+    .product-list-item span {
+        margin-bottom: 18px;
+        font-size: 13px;
+    }
+
+    .product-list-item h3 {
+        font-size: 20px !important;
+        line-height: 1.3;
+        margin-bottom: 12px;
+    }
+
+    .product-list-item p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+}
+/* =========================
+   PRODUCT CARD INTERACTION
+========================= */
+
+.product-list-item {
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease,
+                border-color 0.25s ease;
+}
+
+.product-list-item:hover {
+    transform: translateY(-4px);
+    border-color: #b00000;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.product-list-item h3 {
+    transition: color 0.25s ease;
+}
+
+.product-list-item:hover h3 {
+    color: #b00000;
+}
+
+/* =========================
+   MOBILE CTA BUTTONS
+========================= */
+
+@media (max-width: 768px) {
+
+    .cta a,
+    .product-cta a,
+    .home-cta a {
+        display: inline-block;
+        width: 100%;
+        max-width: 280px;
+        text-align: center;
+        padding: 14px 22px !important;
+        font-size: 14px !important;
+        box-sizing: border-box;
+    }
+
+}
+/* =========================
+   MOBILE INDUSTRIES CARDS
+========================= */
+
+@media (max-width: 768px) {
+
+    .home-industries-grid {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        gap: 18px !important;
+        width: 100% !important;
+    }
+
+    .home-industries-grid > * {
+        width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    .home-industries-card {
+        width: 100% !important;
+        min-height: 150px;
+        padding: 25px !important;
+        box-sizing: border-box;
+    }
+
+}
+/* =========================
+   MOBILE HOME CTA
+========================= */
+
+@media (max-width: 768px) {
+
+    .home-cta {
+        padding: 60px 25px !important;
+        text-align: center;
+    }
+
+    .home-cta h2,
+    .home-cta h3 {
+        font-size: 28px !important;
+        line-height: 1.2 !important;
+        max-width: 340px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .home-cta p {
+        font-size: 15px !important;
+        line-height: 1.6;
+        max-width: 330px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .home-cta a {
+        display: inline-block;
+        width: 100%;
+        max-width: 280px;
+        box-sizing: border-box;
+        padding: 14px 20px !important;
+        text-align: center;
+    }
+
+}
+/* =========================
+   MOBILE HOME INTRO
+========================= */
+
+@media (max-width: 768px) {
+
+    .home-intro {
+        padding: 60px 25px !important;
+    }
+
+    .home-intro-content {
+        width: 100% !important;
+        max-width: 100% !important;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .home-intro h2 {
+        font-size: 30px !important;
+        line-height: 1.2 !important;
+        margin-bottom: 15px;
+    }
+
+    .home-intro p {
+        font-size: 15px !important;
+        line-height: 1.7;
+        max-width: 100%;
+    }
+
+}
+/* =========================
+   MOBILE PRODUCT PAGE POLISH
+========================= */
+
+@media (max-width: 768px) {
+
+    .product-details h2 {
+        font-size: 30px !important;
+        line-height: 1.2 !important;
+        margin-bottom: 18px;
+    }
+
+    .product-details h3 {
+        font-size: 21px !important;
+        line-height: 1.3 !important;
+        margin-top: 30px;
+        margin-bottom: 12px;
+    }
+
+    .product-details p {
+        font-size: 15px !important;
+        line-height: 1.7 !important;
+    }
+
+    .product-image {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 20px !important;
+        margin: 30px 0 !important;
+        box-sizing: border-box;
+    }
+
+    .product-image img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .product-specifications {
+        width: 100% !important;
+        padding: 22px !important;
+        box-sizing: border-box;
+    }
+
+    .product-specifications h3 {
+        margin-top: 0;
+    }
+
+    .product-specifications div {
+        width: 100%;
+        grid-template-columns: 1fr !important;
+        gap: 5px !important;
+    }
+
+    .product-cta {
+        padding: 55px 25px !important;
+        text-align: center;
+    }
+
+}
+/* =========================
+   MOBILE ABOUT PAGE POLISH
+========================= */
+
+@media (max-width: 768px) {
+
+    .about-hero {
+        padding: 60px 25px !important;
+        min-height: auto !important;
+        text-align: center;
+    }
+
+    .about-hero h1 {
+        font-size: 38px !important;
+        line-height: 1.1 !important;
+        margin-bottom: 18px;
+    }
+
+    .about-hero p {
+        font-size: 15px !important;
+        line-height: 1.6;
+        max-width: 100%;
+    }
+
+    .about-content {
+        padding: 55px 25px !important;
+    }
+
+    .about-content h2 {
+        font-size: 30px !important;
+        line-height: 1.2 !important;
+        margin-bottom: 18px;
+    }
+
+    .about-content h3 {
+        font-size: 21px !important;
+        line-height: 1.3;
+    }
+
+    .about-content p {
+        font-size: 15px !important;
+        line-height: 1.7 !important;
+    }
+
+    .about-grid {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+        width: 100% !important;
+    }
+
+    .about-grid > * {
+        width: 100% !important;
+        min-width: 0 !important;
+        box-sizing: border-box;
+    }
+
+    .about-card {
+        padding: 25px !important;
+        width: 100% !important;
+        box-sizing: border-box;
+    }
+
+}
+/* =========================
+   MOBILE INDUSTRIES + QUALITY
+========================= */
+
+@media (max-width: 768px) {
+
+    /* ---------- INDUSTRIES ---------- */
+
+    .industries-hero {
+        padding: 60px 25px !important;
+        min-height: auto !important;
+        text-align: center;
+    }
+
+    .industries-hero h1 {
+        font-size: 38px !important;
+        line-height: 1.1 !important;
+        margin-bottom: 18px;
+    }
+
+    .industries-hero p {
+        font-size: 15px !important;
+        line-height: 1.6;
+    }
+
+    .industries-content {
+        padding: 55px 25px !important;
+    }
+
+    .industries-content h2 {
+        font-size: 30px !important;
+        line-height: 1.2 !important;
+    }
+
+    .industries-content p {
+        font-size: 15px !important;
+        line-height: 1.7 !important;
+    }
+
+    .industries-grid {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+        width: 100% !important;
+    }
+
+    .industries-grid > * {
+        width: 100% !important;
+        min-width: 0 !important;
+        box-sizing: border-box;
+    }
+
+    .industry-card {
+        width: 100% !important;
+        padding: 25px !important;
+        box-sizing: border-box;
+    }
+
+
+    /* ---------- QUALITY ---------- */
+
+    .quality-hero {
+        padding: 60px 25px !important;
+        min-height: auto !important;
+        text-align: center;
+    }
+
+    .quality-hero h1 {
+        font-size: 38px !important;
+        line-height: 1.1 !important;
+        margin-bottom: 18px;
+    }
+
+    .quality-hero p {
+        font-size: 15px !important;
+        line-height: 1.6;
+    }
+
+    .quality-content {
+        padding: 55px 25px !important;
+    }
+
+    .quality-content h2 {
+        font-size: 30px !important;
+        line-height: 1.2 !important;
+    }
+
+    .quality-content h3 {
+        font-size: 21px !important;
+        line-height: 1.3 !important;
+    }
+
+    .quality-content p {
+        font-size: 15px !important;
+        line-height: 1.7 !important;
+    }
+
+    .quality-grid {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+        width: 100% !important;
+    }
+
+    .quality-grid > * {
+        width: 100% !important;
+        min-width: 0 !important;
+        box-sizing: border-box;
+    }
+
+    .quality-card {
+        width: 100% !important;
+        padding: 25px !important;
+        box-sizing: border-box;
+    }
+
+}

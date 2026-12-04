@@ -13,7 +13,9 @@
 <body>
 
 
-    <!-- Navigation -->
+    <!-- =========================
+         NAVIGATION
+    ========================= -->
 
     <nav>
 
@@ -35,7 +37,9 @@
     </nav>
 
 
-    <!-- Quote Hero -->
+    <!-- =========================
+         QUOTE HERO
+    ========================= -->
 
     <section class="quote-hero">
 
@@ -44,12 +48,14 @@
             <p>HOME / REQUEST A QUOTE</p>
 
             <h1>
-                Request a Quote
+                Tell Us About
+                Your Requirement.
             </h1>
 
             <p>
-                Tell us about your grinding wheel
-                requirement.
+                Share your grinding requirement
+                and product details with SGE
+                Grinding Wheels.
             </p>
 
         </div>
@@ -57,33 +63,34 @@
     </section>
 
 
-    <!-- Quote Section -->
+    <!-- =========================
+         QUOTE SECTION
+    ========================= -->
 
     <section class="quote-section">
 
-        <div class="quote-introduction">
+        <div class="quote-container">
 
             <p class="section-label">
-                ENQUIRY
+                REQUEST A QUOTE
             </p>
 
             <h2>
-                Tell Us What You Need
+                Grinding Requirement
             </h2>
 
             <p>
-                Provide your requirement details below.
-                This information will help us understand
-                your grinding application.
+                Provide the details below so we can
+                understand your requirement better.
             </p>
 
-        </div>
 
+            <!-- =========================
+                 QUOTE FORM
+            ========================= -->
 
-        <form class="quote-form">
+            <form class="quote-form">
 
-
-            <div class="form-row">
 
                 <div class="form-group">
 
@@ -96,6 +103,7 @@
                         id="name"
                         name="name"
                         placeholder="Your name"
+                        required
                     >
 
                 </div>
@@ -116,10 +124,6 @@
 
                 </div>
 
-            </div>
-
-
-            <div class="form-row">
 
                 <div class="form-group">
 
@@ -131,7 +135,8 @@
                         type="email"
                         id="email"
                         name="email"
-                        placeholder="Your email"
+                        placeholder="Your email address"
+                        required
                     >
 
                 </div>
@@ -152,65 +157,130 @@
 
                 </div>
 
-            </div>
+
+                <div class="form-group">
+
+                    <label for="product">
+                        Product / Requirement
+                    </label>
+
+                    <select
+                        id="product"
+                        name="product"
+                    >
+
+                        <option value="">
+                            Select a requirement
+                        </option>
+
+                        <option value="cylindrical">
+                            Cylindrical Grinding Wheels
+                        </option>
+
+                        <option value="surface">
+                            Surface Grinding Wheels
+                        </option>
+
+                        <option value="internal">
+                            Internal Grinding Wheels
+                        </option>
+
+                        <option value="centerless">
+                            Centerless Grinding Wheels
+                        </option>
+
+                        <option value="cutting">
+                            Cutting Wheels
+                        </option>
+
+                        <option value="special">
+                            Special Purpose Wheels
+                        </option>
+
+                        <option value="other">
+                            Other Requirement
+                        </option>
+
+                    </select>
+
+                </div>
 
 
-            <div class="form-group">
+                <div class="form-group">
 
-                <label for="product">
-                    Product / Requirement
-                </label>
+                    <label for="details">
+                        Requirement Details
+                    </label>
 
-                <input
-                    type="text"
-                    id="product"
-                    name="product"
-                    placeholder="Example: Cylindrical Grinding Wheel"
-                >
+                    <textarea
+                        id="details"
+                        name="details"
+                        placeholder="Tell us about your grinding application, wheel requirement, dimensions or other relevant details."
+                        required
+                    ></textarea>
 
-            </div>
-
-
-            <div class="form-group">
-
-                <label for="message">
-                    Requirement Details
-                </label>
-
-                <textarea
-                    id="message"
-                    name="message"
-                    rows="7"
-                    placeholder="Tell us about your grinding requirement..."
-                ></textarea>
-
-            </div>
+                </div>
 
 
-            <button type="submit">
-                Submit Enquiry
-            </button>
+                <button type="submit">
+                    Submit Requirement
+                </button>
 
 
-            <p class="form-note">
-                We will use the information provided to
-                understand your enquiry and respond accordingly.
+            </form>
+
+
+            <p class="quote-note">
+                This form is currently a frontend form.
+                Submission functionality will be connected
+                later.
             </p>
 
-        </form>
+        </div>
 
     </section>
 
 
-    <!-- Footer -->
+    <!-- =========================
+         CTA
+    ========================= -->
+
+    <section class="home-cta">
+
+        <p class="section-label">
+            SGE GRINDING WHEELS
+        </p>
+
+        <h2>
+            Need Help With Your Requirement?
+        </h2>
+
+        <p>
+            Contact SGE Grinding Wheels to discuss
+            your grinding application.
+        </p>
+
+        <a href="contact.html">
+            Contact Us
+        </a>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
 
     <footer class="site-footer">
 
         <div class="footer-content">
 
+
             <div class="footer-column">
 
-                <h3>SGE Grinding Wheels</h3>
+                <h3>
+                    SGE Grinding Wheels
+                </h3>
 
                 <p>
                     Precision grinding wheel and abrasive
@@ -222,7 +292,9 @@
 
             <div class="footer-column">
 
-                <h3>Quick Links</h3>
+                <h3>
+                    Quick Links
+                </h3>
 
                 <a href="index.html">Home</a>
                 <a href="about.html">About</a>
@@ -235,7 +307,9 @@
 
             <div class="footer-column">
 
-                <h3>Products</h3>
+                <h3>
+                    Products
+                </h3>
 
                 <a href="products/cylindrical-grinding-wheels.html">
                     Cylindrical Grinding Wheels
@@ -250,11 +324,21 @@
 
             <div class="footer-column">
 
-                <h3>Contact</h3>
+                <h3>
+                    Contact
+                </h3>
 
-                <p>SGE Grinding Wheels</p>
-                <p>Phone: To be specified</p>
-                <p>Email: To be specified</p>
+                <p>
+                    SGE Grinding Wheels
+                </p>
+
+                <p>
+                    Phone: To be specified
+                </p>
+
+                <p>
+                    Email: To be specified
+                </p>
 
                 <a href="quote.html">
                     Request a Quote
@@ -262,13 +346,15 @@
 
             </div>
 
+
         </div>
 
 
         <div class="footer-bottom">
 
             <p>
-                © 2026 SGE Grinding Wheels. All Rights Reserved.
+                © 2026 SGE Grinding Wheels.
+                All Rights Reserved.
             </p>
 
         </div>
