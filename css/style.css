@@ -4855,74 +4855,430 @@ footer {
         word-break: normal;
     }
 }
-.logo {
-    display: flex;
-    align-items: center;
-    flex-shrink: 0;
-}
 
-.logo img {
-    height: 65px;
-    width: auto;
-    max-width: 220px;
-    object-fit: contain;
-    display: block;
-}
+
 /* SGE WEBSITE LOGO */
 
-nav .logo {
+/* SGE NAVBAR LOGO */
+
+/* SGE NAVBAR LOGO */
+
+nav a.logo {
     display: flex;
     align-items: center;
-    flex-shrink: 0;
+    justify-content: center;
+    flex: 0 0 280px;
+    width: 280px;
+    height: 90px;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    outline: 0;
+    box-shadow: none;
+    background: transparent;
     text-decoration: none;
 }
 
-nav .logo img {
+nav a.logo img {
     display: block;
-    height: 65px;
-    width: auto;
-    max-width: 230px;
+    width: 280px;
+    height: 90px;
+    max-width: 100%;
     object-fit: contain;
+    mix-blend-mode: screen;
+    border: 0;
+    outline: 0;
+    box-shadow: none;
 }
+
+/* Logo hover and focus */
+
+nav a.logo:hover,
+nav a.logo:focus,
+nav a.logo:focus-visible,
+nav a.logo:active {
+    border: 0;
+    outline: 0;
+    box-shadow: none;
+    background: transparent;
+}
+
+/* Mobile */
 
 @media (max-width: 768px) {
-    nav .logo img {
-        height: 48px;
-        max-width: 160px;
+    nav a.logo {
+        flex: 0 0 190px;
+        width: 190px;
+        height: 65px;
+    }
+
+    nav a.logo img {
+        width: 190px;
+        height: 65px;
     }
 }
-/* NAVBAR LOGO FIX */
+/* REMOVE LOGO HOVER FRAME */
 
-nav .logo {
+nav a.logo,
+nav a.logo:hover,
+nav a.logo:focus,
+nav a.logo:focus-visible,
+nav a.logo:active {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    text-decoration: none !important;
+    transform: none !important;
+    filter: none !important;
+}
+
+nav a.logo img,
+nav a.logo:hover img {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    transform: none !important;
+}
+
+/* ABOUT PAGE */
+
+.about-page {
+    background: #1c1c1c;
+    color: #ffffff;
+}
+
+/* ABOUT HERO */
+
+.about-hero {
+    padding: 100px 7%;
+    text-align: center;
+    background: #171717;
+}
+
+.about-label {
+    color: #c41625;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.about-hero h1 {
+    font-size: clamp(36px, 5vw, 58px);
+    margin: 0 0 20px;
+    line-height: 1.15;
+}
+
+.about-hero h1 span {
+    color: #c41625;
+}
+
+.about-hero > p:last-child {
+    color: #cccccc;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* COMPANY OVERVIEW */
+
+.about-overview {
+    padding: 90px 7%;
+    display: grid;
+    grid-template-columns: 1.6fr 0.8fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.about-overview-content h2,
+.about-section-heading h2 {
+    font-size: 36px;
+    margin: 0 0 25px;
+}
+
+.about-overview-content > p:not(.about-label) {
+    color: #c5c5c5;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.about-experience {
+    text-align: center;
+    padding: 45px 25px;
+    border: 1px solid #444;
+    background: #222;
+}
+
+.about-experience span {
+    font-size: 100px;
+    font-weight: 800;
+    color: #c41625;
+    line-height: 1;
+}
+
+.about-experience h3 {
+    font-size: 22px;
+    margin: 15px 0 10px;
+}
+
+.about-experience p {
+    color: #aaa;
+    line-height: 1.6;
+}
+
+/* PRODUCT PORTFOLIO */
+
+.about-portfolio {
+    padding: 90px 7%;
+    background: #171717;
+}
+
+.about-section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 50px;
+}
+
+.about-section-heading > p:last-child {
+    color: #aaa;
+    line-height: 1.7;
+}
+
+.about-brand-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.about-brand-card {
+    background: #222;
+    border: 1px solid #393939;
+    padding: 32px 25px;
+    transition: 0.3s ease;
+}
+
+.about-brand-card:hover {
+    border-color: #c41625;
+    transform: translateY(-5px);
+}
+
+.about-brand-card h3 {
+    color: #ffffff;
+    font-size: 22px;
+    margin: 0 0 14px;
+}
+
+.about-brand-card h4 {
+    color: #c41625;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.about-brand-card p {
+    color: #aaa;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* COMMITMENT */
+
+.about-commitment {
+    padding: 90px 12%;
+    text-align: center;
+}
+
+.about-commitment h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.about-commitment > p:not(.about-label) {
+    max-width: 850px;
+    margin: 0 auto 30px;
+    color: #bbb;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+.about-commitment h3 {
+    color: #c41625;
+    font-size: 19px;
+    line-height: 1.5;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .about-brand-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-overview {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-hero {
+        padding: 65px 22px;
+    }
+
+    .about-overview,
+    .about-portfolio {
+        padding: 60px 22px;
+    }
+
+    .about-brand-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-overview-content h2,
+    .about-section-heading h2,
+    .about-commitment h2 {
+        font-size: 29px;
+    }
+
+    .about-experience span {
+        font-size: 75px;
+    }
+
+    .about-commitment {
+        padding: 65px 22px;
+    }
+}
+
+/* CINEMATIC PAGE HERO */
+
+.cinematic-hero {
+    position: relative;
+    min-height: 590px;
     display: flex;
     align-items: center;
-    flex: 0 0 auto;
-    width: 220px;
-    height: 70px;
+    padding: 90px 7%;
     overflow: hidden;
+    isolation: isolate;
+    background:
+        radial-gradient(ellipse at 85% 45%,
+        rgba(155, 15, 25, 0.22), transparent 45%),
+        linear-gradient(110deg, #151515, #202020 65%, #111111);
 }
 
-nav .logo img {
-    display: block !important;
-    width: 220px !important;
-    height: 70px !important;
-    max-width: 220px !important;
-    max-height: 70px !important;
-    object-fit: contain !important;
-    padding: 0 !important;
-    margin: 0 !important;
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        90deg,
+        rgba(15,15,15,0.35),
+        transparent
+    );
 }
 
-@media (max-width: 768px) {
-    nav .logo {
-        width: 155px;
-        height: 50px;
+.cinematic-hero-content {
+    max-width: 780px;
+    animation: heroReveal 1s ease both;
+}
+
+.cinematic-hero-content .section-label {
+    color: #d51b2b;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.cinematic-hero-content h1 {
+    font-size: clamp(42px, 6vw, 76px);
+    line-height: 1.08;
+    margin: 25px 0;
+    color: #fff;
+    letter-spacing: -2px;
+}
+
+.cinematic-hero-content h1 span {
+    color: #c41625;
+}
+
+.cinematic-hero-content > p:not(.section-label) {
+    max-width: 570px;
+    color: #c6c6c6;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.hero-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 22px;
+    margin-top: 28px;
+    padding: 17px 25px;
+    background: #b51220;
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.hero-action:hover {
+    background: #e01b2b;
+    gap: 32px;
+}
+
+.hero-bottom-label {
+    position: absolute;
+    bottom: 28px;
+    right: 7%;
+    color: #777;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+@keyframes heroReveal {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .cinematic-hero {
+        min-height: 490px;
+        padding: 65px 24px;
     }
 
-    nav .logo img {
-        width: 155px !important;
-        height: 50px !important;
-        max-width: 155px !important;
-        max-height: 50px !important;
+    .cinematic-hero-content h1 {
+        letter-spacing: -1px;
     }
+
+    .cinematic-hero-content > p:not(.section-label) {
+        font-size: 16px;
+    }
+
+    .hero-bottom-label {
+        right: 24px;
+        font-size: 9px;
+    }
+}
+
+/* SEAMLESS NAVBAR */
+
+nav {
+    position: relative;
+    width: 100%;
+    z-index: 1000;
+    background: #141414 !important;
+    border: none !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+}
+
+/* HERO BACKGROUND */
+
+.cinematic-hero {
+    background: #141414 !important;
 }
