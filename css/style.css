@@ -577,6 +577,7 @@ nav div a:last-child::after {
 
 /* ABOUT - FOOTER */
 
+
 .site-footer {
     background: #101010;
     color: #fff;
@@ -634,6 +635,16 @@ nav div a:last-child::after {
     color: #fff;
     transform: translateX(4px);
 }
+/* ABOUT - FOOTER */
+.site-footer {
+    width: 100%;
+    grid-column: 1 / -1;
+
+    background: #101010;
+    color: #fff;
+    margin-top: 0;
+    border-top: 1px solid #303030;
+}
 
 /* FOOTER QUOTE BUTTON */
 
@@ -669,7 +680,6 @@ nav div a:last-child::after {
     font-size: 12px;
     letter-spacing: 0.3px;
 }
-
 /* RESPONSIVE FOOTER */
 
 @media (max-width: 900px) {
@@ -1862,43 +1872,81 @@ nav div a:last-child::after {
 
 /* ABOUT - CALL TO ACTION */
 
-/* =========================
-   HOME CTA
-   ========================= */
+
+/* FIXED QUOTE REQUEST SECTION */
 
 .home-cta {
-    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
     padding: 110px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
     background: #171717;
     color: #ffffff;
-    text-align: center;
-    border-top: 1px solid #303030;
-}
-
-.home-cta .section-label {
-    color: #b00000;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 3px;
-    margin-bottom: 20px;
 }
 
 .home-cta h2 {
+    width: 100%;
     max-width: 850px;
     margin: 0 auto 22px;
-    color: #ffffff;
-    font-size: clamp(30px, 4vw, 46px);
-    line-height: 1.2;
-    letter-spacing: -1px;
+    text-align: center;
 }
 
 .home-cta > p:not(.section-label) {
+    width: 100%;
     max-width: 650px;
     margin: 0 auto 35px;
-    color: #b5b5b5;
-    font-size: 16px;
-    line-height: 1.8;
+    text-align: center;
 }
+
+.home-cta a {
+    display: inline-block;
+    padding: 14px 30px;
+    background: #b00000;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 3px;
+    transition: 0.3s ease;
+}
+
+.home-cta a:hover {
+    background: #8d0000;
+    transform: translateY(-2px);
+}
+
+
+/* FIXED FOOTER FRAME */
+
+.site-footer {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    background: #101010;
+    color: #ffffff;
+    border-top: 1px solid #303030;
+}
+
+.footer-content {
+    width: 100%;
+    max-width: 1400px;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 70px 60px;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 45px;
+}
+
+.footer-bottom {
+    width: 100%;
+    box-sizing: border-box;
+}
+
 
 /* CTA BUTTON */
 
@@ -2354,8 +2402,129 @@ nav div a:last-child::after {
     color: #b5b5b5;
 }
 
+   /* -------------------------
+       INDUSTRY CARDS
+    ------------------------- */
 
+    .industries-grid-section {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 60px 25px !important;
+    }
 
+    .industries-grid {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+
+        gap: 20px !important;
+    }
+
+    .industry-card {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+
+        padding: 30px !important;
+    }
+
+    .industry-card h3 {
+        font-size: 22px !important;
+        line-height: 1.3 !important;
+    }
+
+    .industry-card p {
+        width: 100% !important;
+        max-width: 100% !important;
+        font-size: 15px !important;
+        line-height: 1.7 !important;
+    }
+    .industry-card {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    background-color: #1e1e1e;
+}
+
+.industry-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0.55;
+    transition: transform 0.5s ease, opacity 0.4s ease;
+}
+
+.industry-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        90deg,
+        rgba(15, 15, 15, 0.82),
+        rgba(15, 15, 15, 0.48)
+    );
+}
+
+.industry-card > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* Individual card images */
+.industry-card:nth-child(1)::before {
+    background-image: url("../images/industry-engineering.png");
+}
+
+.industry-card:nth-child(2)::before {
+    background-image: url("../images/industry-automotive.png");
+}
+
+.industry-card:nth-child(3)::before {
+    background-image: url("../images/industry-tool-die.png");
+}
+
+.industry-card:nth-child(4)::before {
+    background-image: url("../images/industry-manufacturing.png");
+}
+
+.industry-card:nth-child(5)::before {
+    background-image: url("../images/industry-metal.png");
+}
+
+.industry-card:nth-child(6)::before {
+    background-image: url("../images/industry-food.png");
+}
+
+.industry-card:hover::before {
+    opacity: 0.8;
+    transform: scale(1.06);
+}
+/* INDUSTRY GRID - DESKTOP */
+
+.industries-grid-section {
+    padding: 30px 60px 100px;
+}
+
+.industries-grid {
+    width: 100%;
+    max-width: 1480px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.industry-card {
+    min-height: 280px;
+    padding: 35px;
+    box-sizing: border-box;
+}
 /* =========================
    INDUSTRY FOCUS
    ========================= */
@@ -2412,22 +2581,21 @@ box-sizing: border-box;
 
 .industry-focus-visual {
     min-height: 360px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
+    overflow: hidden;
     background-color: #1e1e1e;
     border-left: 5px solid #b00000;
 }
 
-.industry-focus-visual span {
-    font-size: 32px;
-    font-weight: bold;
-    line-height: 1.3;
-    letter-spacing: 2px;
-    text-align: center;
-    color: #ffffff;
+.industry-focus-visual img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 360px;
+    object-fit: cover;
+}
+
+.industry-focus-visual:hover img {
+    transform: scale(1.03);
 }
 
 /* =========================
@@ -3517,6 +3685,8 @@ box-sizing: border-box;
         font-size: 15px !important;
         line-height: 1.7 !important;
     }
+    
+    
 
 
     /* -------------------------
@@ -4598,6 +4768,7 @@ nav {
         padding: 25px !important;
         box-sizing: border-box;
     }
+    
 
 
     /* ---------- QUALITY ---------- */
@@ -5972,6 +6143,33 @@ nav > div {
 
     .about-overview-content h2 {
         font-size: 31px !important;
+    }
+}
+/* =====================================
+   INDUSTRIES GRID - FINAL LAYOUT FIX
+   ===================================== */
+
+/* Desktop and tablet */
+.industries-grid-section .industries-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    width: 100% !important;
+    max-width: 1480px !important;
+    margin: 0 auto !important;
+    gap: 25px !important;
+}
+
+.industries-grid-section .industry-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 280px;
+    box-sizing: border-box;
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+    .industries-grid-section .industries-grid {
+        grid-template-columns: 1fr !important;
     }
 }
 
