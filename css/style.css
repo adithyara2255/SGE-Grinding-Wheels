@@ -989,6 +989,208 @@ nav div a:last-child::after {
 
     transform: translateY(-2px);
 }
+/* =========================
+   QUALITY INTRO
+========================= */
+
+.quality-intro {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 110px 60px;
+    box-sizing: border-box;
+    background: #171717;
+    color: #fff;
+}
+
+.quality-intro > div {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.quality-intro .section-label {
+    margin-bottom: 18px;
+    color: #b00000;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.quality-intro h2 {
+    max-width: 760px;
+    margin: 0 auto 25px;
+    color: #fff;
+    font-size: 44px;
+    line-height: 1.15;
+}
+
+.quality-intro p:not(.section-label) {
+    max-width: 760px;
+    margin: 0 auto 15px;
+    color: #b5b5b5;
+    font-size: 17px;
+    line-height: 1.8;
+}
+/* =========================
+   QUALITY PRINCIPLES
+========================= */
+
+.quality-principles {
+    width: 100%;
+    padding: 100px 60px;
+    box-sizing: border-box;
+    background: #202020;
+    color: #fff;
+}
+
+.quality-principles-heading {
+    max-width: 1200px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.quality-principles-heading .section-label {
+    color: #b00000;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.quality-principles-heading h2 {
+    margin: 15px 0 0;
+    color: #fff;
+    font-size: 42px;
+}
+
+.quality-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.quality-card {
+    min-width: 0;
+    padding: 38px 28px;
+    box-sizing: border-box;
+    background: #292929;
+    border: 1px solid #3a3a3a;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.quality-card:hover {
+    transform: translateY(-6px);
+    border-color: #b00000;
+}
+
+.quality-card span {
+    display: block;
+    margin-bottom: 28px;
+    color: #ff3838;
+    font-size: 17px;
+    font-weight: 700;
+    text-shadow: 0 2px 5px rgba(0,0,0,.8);
+}
+
+.quality-card h3 {
+    margin: 0 0 18px;
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 700;
+    text-shadow: 0 2px 5px rgba(0,0,0,.8);
+}
+
+.quality-card p {
+    margin: 0;
+    color: #ffffff !important;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.8;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.9);
+    opacity: 1 !important;
+}
+/* =========================
+   QUALITY PROCESS
+========================= */
+
+.quality-process {
+    width: 100%;
+    padding: 110px 60px;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 65px;
+    align-items: center;
+    background: #171717;
+    color: #fff;
+}
+
+.quality-process > div:first-child {
+    max-width: 450px;
+}
+
+.quality-process .section-label {
+    color: #b00000;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.quality-process h2 {
+    margin: 15px 0 20px;
+    color: #fff;
+    font-size: 42px;
+    line-height: 1.2;
+}
+
+.quality-process > div:first-child p:last-child {
+    color: #aaa;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.quality-process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.quality-process-card {
+    min-width: 0;
+    padding: 30px 22px;
+    box-sizing: border-box;
+    background: #252525;
+    border: 1px solid #3a3a3a;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.quality-process-card:hover {
+    transform: translateY(-5px);
+    border-color: #b00000;
+}
+
+.quality-process-card span {
+    display: block;
+    margin-bottom: 25px;
+    color: #b00000;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.quality-process-card h3 {
+    margin: 0 0 14px;
+    color: #fff;
+    font-size: 21px;
+}
+
+.quality-process-card p {
+    margin: 0;
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.7;
+}
 
 /* =========================
    MOBILE / TABLET
@@ -2602,51 +2804,50 @@ box-sizing: border-box;
    QUALITY HERO
    ========================= */
 
-.quality-hero {
-    min-height: 360px;
 
+.quality-hero {
+    min-height: 420px;
     padding: 100px 60px;
 
     display: flex;
-
     align-items: center;
 
-    background-color: #1c1c1c;
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(15, 15, 15, 0.92) 0%,
+            rgba(15, 15, 15, 0.75) 45%,
+            rgba(15, 15, 15, 0.25) 100%
+        ),
+        url("../images/quality-hero.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 
     color: #ffffff;
 }
-
 
 .quality-hero div {
     max-width: 850px;
 }
 
-
 .quality-hero p:first-child {
     margin-bottom: 20px;
-
     font-size: 13px;
-
     letter-spacing: 1.5px;
-
     color: #aaaaaa;
 }
 
-
 .quality-hero h1 {
     margin: 0 0 15px;
-
     font-size: 52px;
-
     line-height: 1.1;
 }
 
-
 .quality-hero p:last-child {
     margin: 0;
-
     font-size: 18px;
-
     color: #cccccc;
 }
 
@@ -2655,41 +2856,53 @@ box-sizing: border-box;
    QUALITY INTRO
    ========================= */
 
-.quality-intro {
-    padding: 100px 60px;
 
-    background-color: #ffffff;
+.quality-hero {
+    min-height: 680px;
+    padding: 150px 60px 100px;
+
+    display: flex;
+    align-items: center;
+
+    box-sizing: border-box;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(15, 15, 15, 0.92) 0%,
+            rgba(15, 15, 15, 0.75) 45%,
+            rgba(15, 15, 15, 0.25) 100%
+        ),
+        url("../images/quality-hero.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: #ffffff;
 }
 
-
-.quality-intro > div {
-    max-width: 900px;
-
-    margin: 0 auto;
-
-    text-align: center;
+.quality-hero div {
+    max-width: 850px;
 }
 
-
-.quality-intro h2 {
-    margin: 0 0 25px;
-
-    font-size: 42px;
-
-    line-height: 1.2;
+.quality-hero p:first-child {
+    margin-bottom: 20px;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    color: #aaaaaa;
 }
 
+.quality-hero h1 {
+    margin: 0 0 15px;
+    font-size: 52px;
+    line-height: 1.1;
+}
 
-.quality-intro p:not(.section-label) {
-    max-width: 750px;
-
-    margin: 0 auto;
-
-    font-size: 17px;
-
-    line-height: 1.8;
-
-    color: #555555;
+.quality-hero p:last-child {
+    margin: 0;
+    font-size: 18px;
+    color: #cccccc;
 }
 
 
@@ -6172,6 +6385,601 @@ nav > div {
         grid-template-columns: 1fr !important;
     }
 }
+/* =========================
+   QUALITY PAGE - DESKTOP FIX
+========================= */
 
+@media (min-width: 769px) {
 
+    /* QUALITY PRINCIPLES */
+    body .quality-principles {
+        width: 100%;
+        max-width: none;
+        padding: 100px 60px;
+        box-sizing: border-box;
+        background: #202020 !important;
+        color: #fff !important;
+    }
+
+    body .quality-principles-heading h2 {
+        color: #fff !important;
+    }
+
+    body .quality-grid .quality-card {
+        background: #292929 !important;
+        border: 1px solid #3a3a3a !important;
+        color: #fff !important;
+    }
+
+    body .quality-grid .quality-card h3 {
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    text-shadow: 0 2px 5px #000000, 0 0 10px #000000;
+}
+
+body .quality-grid .quality-card p {
+    color: #ffffff !important;
+    font-weight: 600 !important;
+    text-shadow: 0 2px 5px #000000, 0 0 10px #000000;
+}
+
+    .quality-principles .quality-grid .quality-card {
+        min-height: 340px !important;
+        aspect-ratio: 4 / 5;
+        background-size: cover !important;
+        background-position: center !important;
+    }
+
+    /* QUALITY PROCESS - FULL WIDTH */
+    body .quality-process {
+        width: 100vw !important;
+        max-width: none !important;
+        margin-left: calc(50% - 50vw) !important;
+        box-sizing: border-box;
+        background: #171717 !important;
+    }
+}
+/* =========================
+   QUALITY PRINCIPLES - MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    .quality-principles {
+        width: 100% !important;
+        padding: 65px 22px !important;
+        background: #202020 !important;
+        color: #fff !important;
+    }
+
+    .quality-principles-heading {
+        margin-bottom: 35px !important;
+        text-align: center;
+    }
+
+    .quality-principles-heading h2 {
+        color: #fff !important;
+        font-size: 32px !important;
+        line-height: 1.2 !important;
+    }
+
+    .quality-grid {
+        grid-template-columns: 1fr !important;
+        gap: 18px !important;
+    }
+
+    .quality-card {
+        min-height: 210px;
+        padding: 28px 24px !important;
+        background: #292929 !important;
+        border: 1px solid #3a3a3a !important;
+    }
+
+    .quality-card span {
+        color: #b00000 !important;
+    }
+
+    .quality-card h3 {
+        color: #fff !important;
+        font-size: 21px !important;
+    }
+
+    .quality-card p {
+        color: #aaa !important;
+        font-size: 15px !important;
+        line-height: 1.7 !important;
+    }
+}
+/* QUALITY CARD IMAGE BACKGROUNDS */
+
+.quality-card {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    background: #292929 !important;
+}
+
+/* Image layer */
+.quality-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    opacity: 0.55;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: opacity 0.4s ease, transform 0.5s ease;
+}
+
+/* Dark overlay */
+.quality-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: rgba(15, 15, 15, 0.48);
+}
+
+/* QUALITY CARD IMAGE VISIBILITY */
+
+/* =================================
+   QUALITY PRINCIPLES - FINAL DESIGN
+================================= */
+
+.quality-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+.quality-grid .quality-card {
+    position: relative;
+    min-height: 340px;
+    padding: 38px 30px;
+    box-sizing: border-box;
+    overflow: hidden;
+
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+
+    border: 1px solid #444;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Individual images and lighter overlays */
+
+.quality-grid .quality-card:nth-child(1) {
+    background-image:
+        linear-gradient(rgba(15,15,15,.20), rgba(15,15,15,.48)),
+        url("../images/quality-precision.jpg") !important;
+}
+
+.quality-grid .quality-card:nth-child(2) {
+    background-image:
+        linear-gradient(rgba(15,15,15,.20), rgba(15,15,15,.48)),
+        url("../images/quality-consistency.jpg") !important;
+}
+
+.quality-grid .quality-card:nth-child(3) {
+    background-image:
+        linear-gradient(rgba(15,15,15,.20), rgba(15,15,15,.48)),
+        url("../images/quality-application.jpg") !important;
+}
+
+.quality-grid .quality-card:nth-child(4) {
+    background-image:
+        linear-gradient(rgba(15,15,15,.20), rgba(15,15,15,.48)),
+        url("../images/quality-performance.jpg") !important;
+}
+
+/* Number */
+
+.quality-grid .quality-card span {
+    color: #ff3030 !important;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 35px;
+}
+
+/* Card heading */
+
+.quality-grid .quality-card h3 {
+    color: #ffffff !important;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0 0 18px;
+}
+
+/* Description */
+
+.quality-grid .quality-card p {
+    color: #eeeeee !important;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* Hover */
+
+.quality-grid .quality-card {
+    transition: transform .35s ease, border-color .35s ease;
+}
+
+.quality-grid .quality-card:hover {
+    transform: translateY(-7px);
+    border-color: #b00000;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .quality-grid {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+    }
+
+    .quality-grid .quality-card {
+        min-height: 230px;
+        padding: 30px 25px !important;
+    }
+
+    .quality-grid .quality-card h3 {
+        font-size: 23px;
+    }
+
+    .quality-grid .quality-card p {
+        font-size: 15px;
+    }
+}
+/* QUALITY CARD TEXT - FINAL READABILITY */
+
+.quality-grid .quality-card span {
+    color: #ff3838 !important;
+    text-shadow: 0 1px 4px rgba(0,0,0,.7);
+}
+
+.quality-grid .quality-card h3 {
+    color: #ffffff !important;
+    text-shadow: 0 2px 5px rgba(0,0,0,.8);
+}
+
+.quality-grid .quality-card p {
+    color: #f1f1f1 !important;
+    text-shadow: 0 1px 4px rgba(0,0,0,.9);
+    line-height: 1.8 !important;
+}
+/* =================================
+   QUALITY CARDS – DESKTOP FINAL FIX
+================================= */
+
+@media (min-width: 769px) {
+
+    /* Card image ratio and dimensions */
+    .quality-principles .quality-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .quality-principles .quality-card {
+        min-height: 340px;
+        padding: 38px 28px;
+        box-sizing: border-box;
+
+        background-size: cover !important;
+        background-position: center !important;
+        background-repeat: no-repeat !important;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+    }
+
+    /* Card numbers */
+    .quality-principles .quality-card span {
+        color: #ff3030 !important;
+        font-size: 17px;
+        font-weight: 700;
+    }
+
+    /* Card headings */
+    .quality-principles .quality-card h3 {
+        color: #ffffff !important;
+        font-size: 25px;
+        font-weight: 700;
+        text-shadow: 0 2px 5px rgba(0,0,0,0.9);
+    }
+
+    /* Card descriptions */
+    .quality-principles .quality-card p {
+        color: #ffffff !important;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 1.8;
+        text-shadow: 0 2px 6px rgba(0,0,0,1);
+        opacity: 1 !important;
+    }
+}
+/* FIX QUALITY CARD TEXT VISIBILITY */
+body .quality-grid .quality-card > * {
+    position: relative;
+    z-index: 2;
+}
+
+body .quality-grid .quality-card h3 {
+    color: #ffffff !important;
+    text-shadow: 0 2px 6px #000000;
+}
+
+body .quality-grid .quality-card p {
+    color: #ffffff !important;
+    opacity: 1 !important;
+    text-shadow: 0 2px 6px #000000;
+}
+/* QUALITY PROCESS - MOBILE CARD FIX */
+@media (max-width: 768px) {
+
+    .quality-process-card {
+        background: #252525 !important;
+        border: 1px solid #444 !important;
+        padding: 28px 24px !important;
+    }
+
+    .quality-process-card span {
+        color: #ff3030 !important;
+    }
+
+    .quality-process-card h3 {
+        color: #ffffff !important;
+        font-size: 20px !important;
+        font-weight: 700 !important;
+    }
+
+    .quality-process-card p {
+        color: #cccccc !important;
+        font-size: 14px !important;
+        line-height: 1.7 !important;
+    }
+}
+
+/* =================================
+   CONTACT SECTION - REDESIGN
+================================= */
+
+.contact-section {
+    width: 100%;
+    padding: 100px 60px;
+    box-sizing: border-box;
+    background: #171717;
+    color: #ffffff;
+}
+
+.contact-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact-info {
+    max-width: 100%;
+}
+
+.contact-info .section-label {
+    margin-bottom: 18px;
+    color: #b00000;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.contact-info h2 {
+    margin: 0 0 20px;
+    color: #ffffff;
+    font-size: 42px;
+    line-height: 1.2;
+}
+
+.contact-description {
+    max-width: 700px;
+    margin-bottom: 45px;
+    color: #b5b5b5;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* CONTACT DETAIL GRID */
+
+.contact-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 900px;
+}
+
+.contact-detail-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    min-width: 0;
+    padding: 28px 30px;
+    box-sizing: border-box;
+    background: #242424;
+    border: 1px solid #383838;
+    transition: border-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.contact-detail-card:hover {
+    border-color: #b00000;
+    transform: translateY(-4px);
+}
+
+.contact-detail-card span {
+    color: #b00000;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.contact-detail-card strong {
+    display: block;
+    margin-bottom: 10px;
+    color: #ffffff;
+    font-size: 18px;
+}
+
+.contact-detail-card p {
+    margin: 0;
+    color: #b5b5b5;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* CONTACT MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .contact-section {
+        padding: 70px 22px;
+    }
+
+    .contact-info h2 {
+        font-size: 32px;
+    }
+
+    .contact-description {
+        font-size: 15px;
+        margin-bottom: 30px;
+    }
+
+    .contact-details {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .contact-detail-card {
+        padding: 24px 22px;
+        gap: 18px;
+    }
+
+    .contact-detail-card strong {
+        font-size: 17px;
+    }
+}
+/* CONTACT SECTION - FULL WIDTH FIX */
+
+body .contact-section {
+    width: 100vw !important;
+    max-width: none !important;
+    margin-left: calc(50% - 50vw) !important;
+    box-sizing: border-box;
+    background: #171717 !important;
+}
+/* CONTACT HERO - PREMIUM REDESIGN */
+
+body .contact-hero {
+    position: relative;
+    min-height: 340px;
+    padding: 65px 4%;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    box-sizing: border-box;
+    background:
+        radial-gradient(
+            circle at 85% 45%,
+            rgba(176, 0, 0, 0.13),
+            transparent 35%
+        ),
+        linear-gradient(110deg, #171717, #202020);
+    border-bottom: 1px solid #303030;
+}
+
+body .contact-hero > div {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+body .contact-hero p:first-child {
+    color: #b5b5b5;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+body .contact-hero h1 {
+    color: #ffffff;
+    font-size: clamp(40px, 5vw, 60px);
+    font-weight: 750;
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
+
+body .contact-hero p:last-child {
+    color: #c0c0c0;
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 700px;
+}
+
+@media (max-width: 768px) {
+    body .contact-hero {
+        min-height: 300px;
+        padding: 55px 22px;
+    }
+
+    body .contact-hero h1 {
+        font-size: 36px;
+    }
+
+    body .contact-hero p:last-child {
+        font-size: 15px;
+    }
+}
+
+/* CONTACT PAGE - MOBILE WIDTH FIX */
+
+@media screen and (max-width: 768px) {
+
+    .contact-section .contact-container {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .contact-section .contact-info {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .contact-section .contact-details {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .contact-section .contact-detail-card {
+        display: flex !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        padding: 22px 20px !important;
+        box-sizing: border-box !important;
+    }
+
+    .contact-section .contact-detail-card p {
+        overflow-wrap: normal !important;
+        word-break: normal !important;
+    }
+}
 
