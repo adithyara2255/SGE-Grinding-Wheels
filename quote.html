@@ -1,367 +1,183 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Request a Quote | SGE Grinding Wheels</title>
-
     <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
-
-    <!-- =========================
-         NAVIGATION
-    ========================= -->
-
     <nav>
-
         <a href="index.html" class="logo">
             <img src="images/sge-logo.png" alt="SGE Grinding Wheels">
         </a>
-
         <div>
-
             <a href="about.html">About</a>
             <a href="products.html">Products</a>
             <a href="industries.html">Industries</a>
             <a href="quality.html">Quality</a>
             <a href="contact.html">Contact</a>
             <a href="quote.html">Request a Quote</a>
-
         </div>
-
     </nav>
 
-
-    <!-- =========================
-         QUOTE HERO
-    ========================= -->
-
+    <!-- QUOTE HERO -->
     <section class="quote-hero">
-
-        <div>
-
-            <p>HOME / REQUEST A QUOTE</p>
+        <div class="quote-hero-content">
+            <p class="quote-breadcrumb">HOME / REQUEST A QUOTE</p>
+            <p class="quote-eyebrow">LET'S DISCUSS YOUR REQUIREMENT</p>
 
             <h1>
-                Tell Us About
-                Your Requirement.
+                Tell Us About Your
+                <span>Requirement.</span>
             </h1>
 
-            <p>
-                Share your grinding requirement
-                and product details with SGE
-                Grinding Wheels.
+            <p class="quote-hero-description">
+                Share your grinding application and product
+                requirements with SGE Grinding Wheels.
+                Our team will help you identify the right solution.
             </p>
-
         </div>
-
+        <div class="quote-hero-watermark">SGE</div>
     </section>
 
-
-    <!-- =========================
-         QUOTE SECTION
-    ========================= -->
-
+    <!-- QUOTE FORM -->
     <section class="quote-section">
-
         <div class="quote-container">
 
-            <p class="section-label">
-                REQUEST A QUOTE
-            </p>
-
-            <h2>
-                Grinding Requirement
-            </h2>
-
-            <p>
-                Provide the details below so we can
-                understand your requirement better.
-            </p>
-
-
-            <!-- =========================
-                 QUOTE FORM
-            ========================= -->
+            <div class="quote-heading">
+                <p class="section-label">REQUEST A QUOTE</p>
+                <h2>Grinding <span>Requirement.</span></h2>
+                <p>
+                    Provide the details below so we can understand
+                    your requirement and application better.
+                </p>
+            </div>
 
             <form class="quote-form">
 
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Name <span>*</span></label>
+                        <input type="text" id="name" name="name"
+                               placeholder="Your name" required>
+                    </div>
 
-                <div class="form-group">
-
-                    <label for="name">
-                        Name
-                    </label>
-
-                    <input
-                        type="text"
-                        id="name"
-                        name="name"
-                        placeholder="Your name"
-                        required
-                    >
-
+                    <div class="form-group">
+                        <label for="company">Company</label>
+                        <input type="text" id="company" name="company"
+                               placeholder="Company name">
+                    </div>
                 </div>
 
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email <span>*</span></label>
+                        <input type="email" id="email" name="email"
+                               placeholder="Your email address" required>
+                    </div>
 
-                <div class="form-group">
-
-                    <label for="company">
-                        Company
-                    </label>
-
-                    <input
-                        type="text"
-                        id="company"
-                        name="company"
-                        placeholder="Company name"
-                    >
-
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone"
+                               placeholder="Your phone number">
+                    </div>
                 </div>
 
-
                 <div class="form-group">
-
-                    <label for="email">
-                        Email
-                    </label>
-
-                    <input
-                        type="email"
-                        id="email"
-                        name="email"
-                        placeholder="Your email address"
-                        required
-                    >
-
-                </div>
-
-
-                <div class="form-group">
-
-                    <label for="phone">
-                        Phone
-                    </label>
-
-                    <input
-                        type="tel"
-                        id="phone"
-                        name="phone"
-                        placeholder="Your phone number"
-                    >
-
-                </div>
-
-
-                <div class="form-group">
-
-                    <label for="product">
-                        Product / Requirement
-                    </label>
-
-                    <select
-                        id="product"
-                        name="product"
-                    >
-
-                        <option value="">
-                            Select a requirement
-                        </option>
-
-                        <option value="cylindrical">
-                            Cylindrical Grinding Wheels
-                        </option>
-
-                        <option value="surface">
-                            Surface Grinding Wheels
-                        </option>
-
-                        <option value="internal">
-                            Internal Grinding Wheels
-                        </option>
-
-                        <option value="centerless">
-                            Centerless Grinding Wheels
-                        </option>
-
-                        <option value="cutting">
-                            Cutting Wheels
-                        </option>
-
-                        <option value="special">
-                            Special Purpose Wheels
-                        </option>
-
-                        <option value="other">
-                            Other Requirement
-                        </option>
-
+                    <label for="product">Product / Requirement</label>
+                    <select id="product" name="product">
+                        <option value="">Select a requirement</option>
+                        <option value="cylindrical">Cylindrical Grinding Wheels</option>
+                        <option value="surface">Surface Grinding Wheels</option>
+                        <option value="segment">Segment Grinding Wheels</option>
+                        <option value="internal">Internal Grinding Wheels</option>
+                        <option value="centerless">Centerless Grinding Wheels</option>
+                        <option value="gear">Gear Grinding Wheels</option>
+                        <option value="tool-room">Tool Room Grinding Wheels</option>
+                        <option value="snagging">Snagging / Fettling Wheels</option>
+                        <option value="cutting">Reinforced Cut-Off Wheels</option>
+                        <option value="sol-gel">Sol Gel Wheels</option>
+                        <option value="diamond-cbn">Diamond & CBN Wheels</option>
+                        <option value="other">Other Requirement</option>
                     </select>
-
                 </div>
-
 
                 <div class="form-group">
-
-                    <label for="details">
-                        Requirement Details
-                    </label>
-
-                    <textarea
-                        id="details"
-                        name="details"
-                        placeholder="Tell us about your grinding application, wheel requirement, dimensions or other relevant details."
-                        required
-                    ></textarea>
-
+                    <label for="details">Requirement Details <span>*</span></label>
+                    <textarea id="details" name="details"
+                        placeholder="Tell us about your grinding application, wheel dimensions, specifications or other relevant details."
+                        required></textarea>
                 </div>
-
 
                 <button type="submit">
-                    Submit Requirement
+                    SUBMIT REQUIREMENT <span>→</span>
                 </button>
-
 
             </form>
 
-
             <p class="quote-note">
-                This form is currently a frontend form.
-                Submission functionality will be connected
-                later.
+                Our team will review your requirement and get in touch.
             </p>
 
         </div>
-
     </section>
 
-
-    <!-- =========================
-         CTA
-    ========================= -->
-
+    <!-- CTA -->
     <section class="home-cta">
-
-        <p class="section-label">
-            SGE GRINDING WHEELS
-        </p>
-
-        <h2>
-            Need Help With Your Requirement?
-        </h2>
-
+        <p class="section-label">SGE GRINDING WHEELS</p>
+        <h2>Need Help With Your Requirement?</h2>
         <p>
-            Contact SGE Grinding Wheels to discuss
-            your grinding application.
+            Contact SGE Grinding Wheels to discuss your grinding application.
         </p>
-
-        <a href="contact.html">
-            Contact Us
-        </a>
-
+        <a href="contact.html">Contact Us</a>
     </section>
 
-
-    <!-- =========================
-         FOOTER
-    ========================= -->
-
+    <!-- FOOTER -->
     <footer class="site-footer">
-
         <div class="footer-content">
 
-
             <div class="footer-column">
-
-                <h3>
-                    SGE Grinding Wheels
-                </h3>
-
+                <h3>SGE Grinding Wheels</h3>
                 <p>
-                    Precision grinding wheel and abrasive
-                    solutions for industrial applications.
+                    Precision grinding wheel and abrasive solutions
+                    for industrial applications.
                 </p>
-
             </div>
 
-
             <div class="footer-column">
-
-                <h3>
-                    Quick Links
-                </h3>
-
+                <h3>Quick Links</h3>
                 <a href="index.html">Home</a>
                 <a href="about.html">About</a>
                 <a href="products.html">Products</a>
                 <a href="industries.html">Industries</a>
                 <a href="quality.html">Quality</a>
-
             </div>
 
-
             <div class="footer-column">
-
-                <h3>
-                    Products
-                </h3>
-
+                <h3>Products</h3>
                 <a href="products/cylindrical-grinding-wheels.html">
                     Cylindrical Grinding Wheels
                 </a>
-
-                <a href="products.html">
-                    View All Products
-                </a>
-
+                <a href="products.html">View All Products</a>
             </div>
-
 
             <div class="footer-column">
-
-                <h3>
-                    Contact
-                </h3>
-
-                <p>
-                    SGE Grinding Wheels
-                </p>
-
-                <p>
-                    Phone: To be specified
-                </p>
-
-                <p>
-                    Email: To be specified
-                </p>
-
-                <a href="quote.html">
-                    Request a Quote
-                </a>
-
+                <h3>Contact</h3>
+                <p>SGE Grinding Wheels</p>
+                <p>Phone: To be specified</p>
+                <p>Email: To be specified</p>
+                <a href="quote.html">Request a Quote</a>
             </div>
 
-
         </div>
-
 
         <div class="footer-bottom">
-
-            <p>
-                © 2026 SGE Grinding Wheels.
-                All Rights Reserved.
-            </p>
-
+            <p>© 2026 SGE Grinding Wheels. All Rights Reserved.</p>
         </div>
-
     </footer>
 
-
 </body>
-
 </html>

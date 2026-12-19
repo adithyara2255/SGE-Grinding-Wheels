@@ -9830,128 +9830,1216 @@ body .contact-quote-cta > a:hover {
     }
 }
 
-/* SGE FOOTER LOGO AND RED GLOW */
+/* FORCE FOOTER FOUR-COLUMN LAYOUT */
 
 .site-footer {
-    position: relative;
+    display: block !important;
+    width: 100% !important;
+    background: #101010 !important;
     overflow: hidden;
-    background: #101010;
-    border-top: 1px solid rgba(255, 0, 0, 0.25);
 }
 
-.site-footer::before {
-    content: "";
-    position: absolute;
-    top: -100px;
-    right: -100px;
-    width: 420px;
-    height: 300px;
-    background: radial-gradient(
-        ellipse,
-        rgba(190, 0, 0, 0.20),
-        transparent 70%
-    );
-    pointer-events: none;
+.site-footer .footer-content {
+    display: grid !important;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr !important;
+    width: 100% !important;
+    max-width: 1600px !important;
+    margin: 0 auto !important;
+    padding: 80px 7.6% !important;
+    gap: 55px !important;
+    box-sizing: border-box !important;
 }
 
-.site-footer::after {
+.site-footer .footer-column {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    visibility: visible !important;
+}
+
+.site-footer .footer-column h3 {
+    color: #fff !important;
+    font-size: 21px !important;
+    margin: 0 0 32px !important;
+    padding-bottom: 16px !important;
+    position: relative;
+}
+
+.site-footer .footer-column h3::after {
     content: "";
     position: absolute;
     bottom: 0;
     left: 0;
-    width: 100%;
+    width: 48px;
     height: 2px;
-    background: linear-gradient(
-        90deg,
-        transparent,
-        #b00000,
-        #ff2020,
-        #b00000,
-        transparent
-    );
-    box-shadow: 0 0 15px rgba(255, 0, 0, 0.65);
+    background: #b00000;
 }
 
-.site-footer .footer-brand {
+.site-footer .footer-column p,
+.site-footer .footer-column a {
+    color: #aaa !important;
+    font-size: 15px !important;
+    line-height: 1.9 !important;
+}
+
+.site-footer .footer-column a:hover {
+    color: #fff !important;
+}
+
+.site-footer .footer-bottom {
+    border-top: 1px solid #303030;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 900px) {
+    .site-footer .footer-content {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 550px) {
+    .site-footer .footer-content {
+        grid-template-columns: 1fr !important;
+        padding: 50px 25px !important;
+        gap: 30px !important;
+    }
+}
+
+/* =====================================
+   CONTACT SECTION - RED GLOW DESIGN
+===================================== */
+
+body .contact-section {
     position: relative;
-    z-index: 2;
-}
-
-.site-footer .footer-brand img {
-    display: block;
-    width: 190px;
-    max-width: 100%;
-    height: auto;
-    object-fit: contain;
-    filter: drop-shadow(0 0 12px rgba(220, 0, 0, 0.25));
-}
-
-.site-footer .footer-brand p {
-    color: #999;
-    font-size: 13px;
-    margin-top: 15px;
-}
-
-/* SGE FOOTER LOGO AND RED GLOW */
-
-.site-footer {
-    position: relative;
+    isolation: isolate;
     overflow: hidden;
-    background: #101010;
-    border-top: 1px solid rgba(255, 0, 0, 0.25);
+    padding: 85px 7% 130px !important;
+    background:
+        radial-gradient(ellipse at 85% 100%,
+            rgba(150, 0, 0, 0.16), transparent 40%),
+        linear-gradient(120deg, #080808, #111111 55%, #080808) !important;
 }
 
-.site-footer::before {
+/* Subtle industrial texture */
+body .contact-section::before {
     content: "";
     position: absolute;
-    top: -100px;
-    right: -100px;
-    width: 420px;
-    height: 300px;
-    background: radial-gradient(
-        ellipse,
-        rgba(190, 0, 0, 0.20),
-        transparent 70%
-    );
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.18;
+    background:
+        repeating-linear-gradient(
+            135deg,
+            transparent 0,
+            transparent 3px,
+            rgba(255,255,255,0.025) 4px,
+            transparent 5px
+        );
+}
+
+/* Sweeping red light at the bottom */
+body .contact-section::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    left: -5%;
+    bottom: -100px;
+    width: 115%;
+    height: 190px;
+    border-top: 4px solid #ff1717;
+    border-radius: 50% 50% 0 0;
+    transform: rotate(-5deg);
+    box-shadow:
+        0 -5px 15px rgba(255, 0, 0, 0.7),
+        0 -12px 35px rgba(255, 0, 0, 0.25);
     pointer-events: none;
 }
 
-.site-footer::after {
+/* Heading */
+body .contact-section-heading {
+    position: relative;
+    z-index: 1;
+    grid-template-columns: 1fr 0.85fr !important;
+    gap: 55px !important;
+    margin-bottom: 65px !important;
+}
+
+body .contact-section-heading .section-label {
+    color: #ed1717 !important;
+    letter-spacing: 3px !important;
+    font-weight: 800 !important;
+}
+
+body .contact-section-heading h2 {
+    color: #fff !important;
+    font-size: clamp(38px, 4.2vw, 62px) !important;
+    font-weight: 800 !important;
+}
+
+body .contact-section-heading h2 span {
+    color: #ed1717 !important;
+}
+
+body .contact-section-heading > p {
+    border-left: 2px solid #e00000 !important;
+    color: #d0d0d0 !important;
+    line-height: 1.9 !important;
+}
+
+/* Four contact cards */
+body .contact-details {
+    position: relative;
+    z-index: 1;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 22px !important;
+    max-width: none !important;
+}
+
+body .contact-detail-card {
+    position: relative;
+    min-height: 220px !important;
+    padding: 35px 25px !important;
+    background: linear-gradient(145deg, #171717, #101010) !important;
+    border: 1px solid #494040 !important;
+    border-radius: 17px !important;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+    transition: all 0.35s ease !important;
+}
+
+body .contact-detail-card::after {
     content: "";
     position: absolute;
     bottom: 0;
-    left: 0;
-    width: 100%;
+    left: 10%;
+    width: 80%;
     height: 2px;
-    background: linear-gradient(
-        90deg,
-        transparent,
-        #b00000,
-        #ff2020,
-        #b00000,
-        transparent
-    );
-    box-shadow: 0 0 15px rgba(255, 0, 0, 0.65);
+    background: #ff1717;
+    box-shadow: 0 0 12px #ff1717;
 }
 
-.site-footer .footer-brand {
+body .contact-detail-card:hover {
+    transform: translateY(-7px);
+    border-color: #ed1717 !important;
+    box-shadow: 0 0 25px rgba(220,0,0,0.2);
+}
+
+/* Card text */
+body .contact-detail-card small {
+    color: #aaa !important;
+    letter-spacing: 2px !important;
+}
+
+body .contact-detail-card strong {
+    color: #fff !important;
+    font-size: 19px !important;
+}
+
+body .contact-detail-card p {
+    color: #c2c2c2 !important;
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+    body .contact-details {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 600px) {
+    body .contact-section {
+        padding: 60px 20px 110px !important;
+    }
+
+    body .contact-section-heading {
+        display: block !important;
+        margin-bottom: 35px !important;
+    }
+
+    body .contact-section-heading > p {
+        margin-top: 25px !important;
+    }
+
+    body .contact-details {
+        grid-template-columns: 1fr !important;
+    }
+
+    body .contact-detail-card {
+        min-height: 160px !important;
+    }
+}
+
+/* =========================================
+   SGE REQUEST A QUOTE - DARK INDUSTRIAL DESIGN
+   ========================================= */
+
+body .quote-section {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 90px 7% 110px;
+    background: #141414;
+    color: #ffffff;
+    box-sizing: border-box;
+}
+
+body .quote-container {
+    width: 100%;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+body .quote-container > .section-label {
+    color: #e31818;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+body .quote-container h2 {
+    color: #ffffff;
+    font-size: 36px;
+    margin: 0 0 15px;
+}
+
+body .quote-container > p:not(.section-label):not(.quote-note) {
+    color: #bcbcbc;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+/* FORM PANEL */
+
+body .quote-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    padding: 42px;
+    box-sizing: border-box;
+    background: #1c1c1c;
+    border: 1px solid #363636;
+    border-radius: 8px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.22);
+}
+
+/* FORM GROUPS */
+
+body .quote-form .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    width: 100%;
+    margin: 0;
+}
+
+body .quote-form .form-group label {
+    color: #eeeeee;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* INPUT FIELDS */
+
+body .quote-form .form-group input,
+body .quote-form .form-group select,
+body .quote-form .form-group textarea {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 15px 16px;
+    box-sizing: border-box;
+    background: #252525;
+    color: #ffffff;
+    border: 1px solid #414141;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 15px;
+    transition: border-color 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+body .quote-form .form-group input::placeholder,
+body .quote-form .form-group textarea::placeholder {
+    color: #929292;
+}
+
+body .quote-form .form-group select {
+    color-scheme: dark;
+    cursor: pointer;
+}
+
+body .quote-form .form-group select option {
+    background: #252525;
+    color: #ffffff;
+}
+
+body .quote-form .form-group input:focus,
+body .quote-form .form-group select:focus,
+body .quote-form .form-group textarea:focus {
+    outline: none;
+    border-color: #c90000;
+    box-shadow: 0 0 0 3px rgba(201, 0, 0, 0.12);
+}
+
+body .quote-form .form-group textarea {
+    min-height: 170px;
+    resize: vertical;
+}
+
+/* SUBMIT BUTTON */
+
+body .quote-form button {
+    width: fit-content;
+    padding: 16px 34px;
+    margin-top: 5px;
+    border: 1px solid #c90000;
+    border-radius: 4px;
+    background: #b00000;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.25s ease,
+                transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+body .quote-form button:hover {
+    background: #d00000;
+    box-shadow: 0 5px 18px rgba(190, 0, 0, 0.25);
+    transform: translateY(-2px);
+}
+
+/* FORM NOTE */
+
+body .quote-container .quote-note {
+    margin-top: 20px;
+    color: #929292;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+    body .quote-section {
+        padding: 65px 24px 80px;
+    }
+
+    body .quote-container h2 {
+        font-size: 29px;
+    }
+
+    body .quote-form {
+        padding: 25px 20px;
+        gap: 20px;
+    }
+
+    body .quote-form button {
+        width: 100%;
+    }
+}
+
+/* QUOTE FORM TWO-COLUMN LAYOUT */
+
+body .quote-form .form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    width: 100%;
+}
+
+body .quote-form .form-row .form-group {
+    min-width: 0;
+}
+
+@media (max-width: 768px) {
+    body .quote-form .form-row {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+/* QUOTE FORM - LABEL AND INPUT COLOUR FIX */
+
+body .quote-section .quote-form .form-group label {
+    color: #f2f2f2 !important;
+    font-weight: 600;
+}
+
+body .quote-section .quote-form .form-group input,
+body .quote-section .quote-form .form-group select,
+body .quote-section .quote-form .form-group textarea {
+    background: #252525 !important;
+    color: #ffffff !important;
+    border: 1px solid #444444 !important;
+}
+
+body .quote-section .quote-form .form-group input::placeholder,
+body .quote-section .quote-form .form-group textarea::placeholder {
+    color: #999999 !important;
+}
+
+body .quote-section .quote-form .form-group input:focus,
+body .quote-section .quote-form .form-group select:focus,
+body .quote-section .quote-form .form-group textarea:focus {
+    border-color: #c90000 !important;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(201, 0, 0, 0.15);
+}
+
+/* ==========================================
+   SGE QUOTE PAGE - COMPLETE DESIGN
+   ========================================== */
+
+body.quote-page .quote-section {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 90px 7% 100px;
+    background: #141414 !important;
+    color: #ffffff !important;
+    box-sizing: border-box;
+}
+
+body.quote-page .quote-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+body.quote-page .quote-heading {
+    margin-bottom: 35px;
+}
+
+body.quote-page .quote-heading .section-label {
+    color: #e31818 !important;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+body.quote-page .quote-heading h2 {
+    color: #ffffff !important;
+    font-size: 38px;
+    line-height: 1.2;
+    margin: 0 0 15px;
+}
+
+body.quote-page .quote-heading > p:last-child {
+    color: #bdbdbd !important;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* FORM PANEL */
+
+body.quote-page .quote-form {
+    display: flex !important;
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+    padding: 42px;
+    margin: 0;
+    box-sizing: border-box;
+    background: #1c1c1c !important;
+    border: 1px solid #383838 !important;
+    border-radius: 8px;
+}
+
+/* TWO COLUMN ROWS */
+
+body.quote-page .quote-form .form-row {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+    margin: 0;
+}
+
+/* FORM GROUP */
+
+body.quote-page .quote-form .form-group {
+    display: flex !important;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+}
+
+/* LABELS */
+
+body.quote-page .quote-form .form-group label {
+    display: block;
+    color: #f5f5f5 !important;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* INPUTS, SELECT AND TEXTAREA */
+
+body.quote-page .quote-form .form-group input,
+body.quote-page .quote-form .form-group select,
+body.quote-page .quote-form .form-group textarea {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 15px 16px;
+    box-sizing: border-box;
+    background-color: #252525 !important;
+    color: #ffffff !important;
+    border: 1px solid #454545 !important;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 15px;
+    transition: border-color 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+body.quote-page .quote-form .form-group input::placeholder,
+body.quote-page .quote-form .form-group textarea::placeholder {
+    color: #999999 !important;
+    opacity: 1;
+}
+
+body.quote-page .quote-form .form-group select {
+    color-scheme: dark;
+    cursor: pointer;
+}
+
+body.quote-page .quote-form .form-group select option {
+    background: #252525;
+    color: #ffffff;
+}
+
+body.quote-page .quote-form .form-group input:focus,
+body.quote-page .quote-form .form-group select:focus,
+body.quote-page .quote-form .form-group textarea:focus {
+    outline: none;
+    border-color: #d00000 !important;
+    box-shadow: 0 0 0 3px rgba(208, 0, 0, 0.15);
+}
+
+body.quote-page .quote-form .form-group textarea {
+    min-height: 170px;
+    resize: vertical;
+}
+
+/* SUBMIT BUTTON */
+
+body.quote-page .quote-form button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: fit-content;
+    padding: 16px 32px;
+    margin: 0;
+    background: #b00000 !important;
+    color: #ffffff !important;
+    border: 1px solid #b00000 !important;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+body.quote-page .quote-form button:hover {
+    background: #d00000 !important;
+    border-color: #d00000 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(190, 0, 0, 0.25);
+}
+
+/* FORM NOTE */
+
+body.quote-page .quote-note {
+    margin: 20px 0 0;
+    color: #999999 !important;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    body.quote-page .quote-section {
+        padding: 65px 24px 75px;
+    }
+
+    body.quote-page .quote-heading h2 {
+        font-size: 30px;
+    }
+
+    body.quote-page .quote-form {
+        padding: 25px 20px;
+        gap: 22px;
+    }
+
+    body.quote-page .quote-form .form-row {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    body.quote-page .quote-form button {
+        width: 100%;
+    }
+}
+
+/* =====================================================
+   SGE REQUEST A QUOTE - PREMIUM DARK DESIGN
+   ===================================================== */
+
+body .quote-hero {
+    position: relative;
+    isolation: isolate;
+    min-height: 390px;
+    padding: 105px 8% 85px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    box-sizing: border-box;
+    background:
+        radial-gradient(ellipse at 85% 80%,
+        rgba(150, 0, 0, 0.15), transparent 38%),
+        linear-gradient(120deg, #090909, #171717 65%, #101010);
+    color: #ffffff;
+}
+
+body .quote-hero-content {
     position: relative;
     z-index: 2;
+    width: 100%;
+    max-width: 900px;
 }
 
-.site-footer .footer-brand img {
-    display: block;
-    width: 190px;
-    max-width: 100%;
-    height: auto;
-    object-fit: contain;
-    filter: drop-shadow(0 0 12px rgba(220, 0, 0, 0.25));
-}
-
-.site-footer .footer-brand p {
-    color: #999;
+body .quote-hero .quote-breadcrumb {
+    margin: 0 0 30px;
+    color: #929292;
     font-size: 13px;
-    margin-top: 15px;
+    letter-spacing: 1.5px;
 }
 
+body .quote-hero .quote-eyebrow {
+    margin: 0 0 15px;
+    color: #d00000;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
 
+body .quote-hero h1 {
+    max-width: 850px;
+    margin: 0 0 22px;
+    color: #ffffff;
+    font-size: clamp(38px, 5vw, 62px);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -1.5px;
+}
+
+body .quote-hero h1 span {
+    color: #d00000;
+}
+
+body .quote-hero .quote-hero-description {
+    max-width: 650px;
+    margin: 0;
+    color: #bcbcbc;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+body .quote-hero-watermark {
+    position: absolute;
+    right: 7%;
+    bottom: -65px;
+    z-index: 1;
+    color: rgba(255, 255, 255, 0.025);
+    font-size: clamp(180px, 25vw, 340px);
+    font-weight: 900;
+    line-height: 1;
+    pointer-events: none;
+}
+
+/* QUOTE SECTION */
+
+body .quote-section {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 95px 8% 110px;
+    box-sizing: border-box;
+    background: #111111;
+    color: #ffffff;
+}
+
+body .quote-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+body .quote-heading {
+    margin-bottom: 38px;
+}
+
+body .quote-heading .section-label {
+    margin-bottom: 14px;
+    color: #d00000;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+body .quote-heading h2 {
+    margin: 0 0 15px;
+    color: #ffffff;
+    font-size: 38px;
+    line-height: 1.2;
+}
+
+body .quote-heading h2 span {
+    color: #d00000;
+}
+
+body .quote-heading > p:last-child {
+    margin: 0;
+    color: #a8a8a8;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* FORM PANEL */
+
+body .quote-section .quote-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+    padding: 42px;
+    box-sizing: border-box;
+    background: linear-gradient(145deg, #1d1d1d, #171717);
+    border: 1px solid #363636;
+    border-top: 2px solid #b00000;
+    border-radius: 7px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* TWO COLUMN ROWS */
+
+body .quote-section .quote-form .form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+body .quote-section .quote-form .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+}
+
+/* LABELS */
+
+body .quote-section .quote-form label {
+    display: block;
+    margin: 0;
+    color: #eeeeee !important;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+body .quote-section .quote-form label span {
+    color: #e00000;
+}
+
+/* INPUTS */
+
+body .quote-section .quote-form input,
+body .quote-section .quote-form select,
+body .quote-section .quote-form textarea {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    min-height: 52px;
+    padding: 14px 16px;
+    box-sizing: border-box;
+    border: 1px solid #424242 !important;
+    border-radius: 3px;
+    outline: none;
+    background: #252525 !important;
+    color: #ffffff !important;
+    font-family: inherit;
+    font-size: 15px;
+    transition: border-color 0.25s ease,
+                box-shadow 0.25s ease,
+                background 0.25s ease;
+}
+
+body .quote-section .quote-form input::placeholder,
+body .quote-section .quote-form textarea::placeholder {
+    color: #999999 !important;
+    opacity: 1;
+}
+
+body .quote-section .quote-form select {
+    color-scheme: dark;
+    cursor: pointer;
+}
+
+body .quote-section .quote-form textarea {
+    min-height: 170px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+body .quote-section .quote-form input:focus,
+body .quote-section .quote-form select:focus,
+body .quote-section .quote-form textarea:focus {
+    border-color: #c90000 !important;
+    background: #292929 !important;
+    box-shadow: 0 0 0 3px rgba(201, 0, 0, 0.13);
+}
+
+/* SUBMIT BUTTON */
+
+body .quote-section .quote-form button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: fit-content;
+    min-height: 52px;
+    margin-top: 5px;
+    padding: 15px 28px;
+    border: 1px solid #d00000;
+    border-radius: 3px;
+    background: #b00000;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: background 0.25s ease,
+                transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+body .quote-section .quote-form button:hover {
+    background: #d00000;
+    box-shadow: 0 6px 20px rgba(190, 0, 0, 0.25);
+    transform: translateY(-2px);
+}
+
+body .quote-section .quote-form button span {
+    font-size: 19px;
+}
+
+/* FORM NOTE */
+
+body .quote-section .quote-note {
+    margin-top: 18px;
+    color: #858585;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    body .quote-hero {
+        min-height: 350px;
+        padding: 85px 25px 65px;
+    }
+
+    body .quote-hero h1 {
+        font-size: 39px;
+        letter-spacing: -0.5px;
+    }
+
+    body .quote-hero .quote-hero-description {
+        font-size: 15px;
+    }
+
+    body .quote-section {
+        padding: 65px 25px 80px;
+    }
+
+    body .quote-heading h2 {
+        font-size: 30px;
+    }
+
+    body .quote-section .quote-form {
+        padding: 25px 20px;
+        gap: 22px;
+    }
+
+    body .quote-section .quote-form .form-row {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    body .quote-section .quote-form button {
+        width: 100%;
+    }
+
+    body .quote-hero-watermark {
+        right: 0;
+        bottom: -20px;
+        font-size: 170px;
+    }
+}
+
+@media (max-width: 480px) {
+    body .quote-hero h1 {
+        font-size: 34px;
+    }
+
+    body .quote-section {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    body .quote-section .quote-form {
+        padding: 22px 16px;
+    }
+}
+
+/* =====================================
+   SGE RESPONSIVE NAVBAR - FINAL
+===================================== */
+
+.sge-navbar {
+    box-sizing: border-box;
+}
+
+.sge-navbar .nav-toggle {
+    display: none;
+}
+
+/* MOBILE AND TABLET NAVIGATION */
+
+@media (max-width: 768px) {
+
+    body nav.sge-navbar {
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+
+        width: 100% !important;
+        height: 76px !important;
+        min-height: 76px !important;
+
+        padding: 8px 20px !important;
+
+        display: flex !important;
+        flex-direction: row !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+
+        background: #080808 !important;
+        z-index: 99999 !important;
+
+        animation: none !important;
+        box-sizing: border-box !important;
+    }
+
+    body nav.sge-navbar > a.logo {
+        display: flex !important;
+        flex: 0 0 auto !important;
+
+        width: 120px !important;
+        height: 58px !important;
+
+        margin: 0 !important;
+    }
+
+    body nav.sge-navbar > a.logo img {
+        width: 100% !important;
+        height: 100% !important;
+
+        object-fit: contain !important;
+    }
+
+    /* HAMBURGER BUTTON */
+
+    body nav.sge-navbar .nav-toggle {
+        display: flex !important;
+
+        width: 42px !important;
+        height: 42px !important;
+
+        padding: 9px !important;
+
+        flex-direction: column !important;
+        justify-content: center !important;
+        align-items: center !important;
+
+        gap: 6px !important;
+
+        background: transparent !important;
+        border: 1px solid #444 !important;
+        border-radius: 5px !important;
+
+        cursor: pointer;
+    }
+
+    body nav.sge-navbar .nav-toggle span {
+        display: block !important;
+
+        width: 21px !important;
+        height: 2px !important;
+
+        background: #ffffff !important;
+        border-radius: 2px;
+    }
+
+    /* DROPDOWN MENU */
+
+    body nav.sge-navbar > .nav-links {
+        display: none !important;
+
+        position: absolute !important;
+
+        top: 76px !important;
+        left: 0 !important;
+
+        width: 100% !important;
+
+        padding: 15px 22px 22px !important;
+
+        flex-direction: column !important;
+        align-items: stretch !important;
+
+        gap: 0 !important;
+
+        background: #0b0b0b !important;
+        border-top: 1px solid #292929 !important;
+        border-bottom: 2px solid #b00000 !important;
+
+        box-sizing: border-box !important;
+    }
+
+    body nav.sge-navbar > .nav-links.is-open {
+        display: flex !important;
+    }
+
+    body nav.sge-navbar > .nav-links a {
+        display: block !important;
+
+        width: 100% !important;
+
+        padding: 14px 4px !important;
+
+        color: #eeeeee !important;
+        font-size: 14px !important;
+        font-weight: 500 !important;
+
+        text-decoration: none !important;
+        border-bottom: 1px solid #242424;
+
+        box-sizing: border-box !important;
+    }
+
+    body nav.sge-navbar > .nav-links a:last-child {
+        display: block !important;
+
+        margin-top: 13px !important;
+        padding: 13px 15px !important;
+
+        text-align: center !important;
+
+        color: #ffffff !important;
+        background: #b00000 !important;
+
+        border: none !important;
+        border-radius: 4px !important;
+    }
+
+    body nav.sge-navbar > .nav-links a::after {
+        display: none !important;
+    }
+}
+
+/* MOBILE NAVIGATION ONLY */
+@media screen and (max-width: 768px) {
+
+    #nav-menu-toggle {
+        display: none;
+    }
+
+    .sge-navbar {
+        position: relative;
+    }
+
+    .nav-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+        width: 40px;
+        height: 40px;
+        padding: 9px;
+        cursor: pointer;
+        border: 1px solid #444;
+        border-radius: 5px;
+    }
+
+    .nav-toggle span {
+        width: 100%;
+        height: 2px;
+        background: white;
+        transition: 0.3s;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        box-sizing: border-box;
+        background: #080808;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px 22px 20px;
+        z-index: 1000;
+    }
+
+    #nav-menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 15px 5px;
+        border-bottom: 1px solid #292929;
+    }
+
+    .nav-links a:last-child {
+        margin-top: 12px;
+        text-align: center;
+        background: #c90000;
+        padding: 13px;
+    }
+
+}
